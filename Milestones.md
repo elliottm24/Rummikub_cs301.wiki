@@ -9,4 +9,4 @@ Current Milestones:
 
 Stretch Goals:
 1. Combinations
-
+2. Joker implementation 
