@@ -1,11 +1,9 @@
 Current Milestones:
-1. Draw Tiles
-2. Swap Tiles
-3. Draw from Board
-4. Make sure all data is being properly stored
-5. Easy CPU
-6. Hard CPU
-7. Win state
+1. Drawing tiles on Player’s hand
+2. Placing tiles on board (player)
+3. AI player placing tile on board
+4. Drawing tiles on board
+5. Temp win state (alpha release version)
 
 Stretch Goals:
 1. Combinations
